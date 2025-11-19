@@ -1,0 +1,4 @@
+PROBLEM_FILE = /home/cx/sim_ws/dev1_2024_ws/src/seg_fuel/fuel_planner/utils/lkh_tsp_solver/resource/single.tsp
+GAIN23 = NO
+OUTPUT_TOUR_FILE =/home/cx/sim_ws/dev1_2024_ws/src/seg_fuel/fuel_planner/utils/lkh_tsp_solver/resource/single.txt
+RUNS = 1
